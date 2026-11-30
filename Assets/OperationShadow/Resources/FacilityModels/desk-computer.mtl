@@ -1,0 +1,15 @@
+newmtl desk-computer_0
+Kd 0.6750623 0.7100219 0.7735849
+d 1
+illum 2
+
+newmtl desk-computer_1
+Kd 0.843137264 0.870588243 0.9098039
+d 1
+illum 2
+
+newmtl desk-computer_2
+Kd 0.274509817 0.298039228 0.34117648
+d 1
+illum 2
+

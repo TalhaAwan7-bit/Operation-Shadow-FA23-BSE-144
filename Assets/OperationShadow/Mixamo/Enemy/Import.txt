@@ -1,0 +1,2 @@
+Place this role's skinned Character.fbx and Mixamo Idle.fbx, Walk.fbx and Run.fbx here.
+See the project README for official character downloads and Adobe export settings.

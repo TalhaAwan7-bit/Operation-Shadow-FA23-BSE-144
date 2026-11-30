@@ -1,0 +1,15 @@
+newmtl Prop_Fan_Small_MI_Trim_02
+Kd 0.34 0.4 0.45
+d 1
+illum 2
+
+newmtl Prop_Fan_Small_MI_Trim_01
+Kd 0.34 0.4 0.45
+d 1
+illum 2
+
+newmtl Prop_Fan_Small_M_Black
+Kd 0.0057737254537642 0.0057737254537642 0.0057737254537642
+d 1
+illum 2
+

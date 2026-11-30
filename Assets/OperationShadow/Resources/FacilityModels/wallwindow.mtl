@@ -1,0 +1,20 @@
+newmtl wallwindow_wood
+Kd 0.29 0.34 0.39
+d 1
+illum 2
+
+newmtl wallwindow_metalDark
+Kd 0.305882365 0.3882353 0.3882353
+d 1
+illum 2
+
+newmtl wallwindow__defaultMat
+Kd 1 1 1
+d 1
+illum 2
+
+newmtl wallwindow_glass
+Kd 0.698039234 0.827451 0.768627465
+d 0.26
+illum 2
+

@@ -1,0 +1,10 @@
+newmtl Prop_Light_Wide_MI_Trim_01
+Kd 0.34 0.4 0.45
+d 1
+illum 2
+
+newmtl Prop_Light_Wide_M_Light
+Kd 0.72 0.86 0.87
+d 1
+illum 2
+

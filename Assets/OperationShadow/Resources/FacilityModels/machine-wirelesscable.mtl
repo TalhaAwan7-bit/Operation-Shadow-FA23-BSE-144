@@ -1,0 +1,20 @@
+newmtl machine-wirelesscable_0
+Kd 0.843137264 0.870588243 0.9098039
+d 1
+illum 2
+
+newmtl machine-wirelesscable_1
+Kd 1 0.628524244 0.2028302
+d 1
+illum 2
+
+newmtl machine-wirelesscable_2
+Kd 0.274509817 0.298039228 0.34117648
+d 1
+illum 2
+
+newmtl machine-wirelesscable_3
+Kd 0.6750623 0.7100219 0.7735849
+d 1
+illum 2
+

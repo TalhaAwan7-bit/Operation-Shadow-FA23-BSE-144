@@ -1,0 +1,10 @@
+newmtl computerkeyboard_0
+Kd 0.305882365 0.3882353 0.3882353
+d 1
+illum 2
+
+newmtl computerkeyboard_1
+Kd 0.368627459 0.466666669 0.466666669
+d 1
+illum 2
+

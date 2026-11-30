@@ -1,0 +1,10 @@
+newmtl computerscreen_0
+Kd 0.305882365 0.3882353 0.3882353
+d 1
+illum 2
+
+newmtl computerscreen_1
+Kd 0.74061054 0.822866738 0.8396226
+d 1
+illum 2
+

@@ -1,0 +1,10 @@
+newmtl chairdesk_0
+Kd 0.368627459 0.466666669 0.466666669
+d 1
+illum 2
+
+newmtl chairdesk_1
+Kd 0.9433962 0.367175967 0.3426486
+d 1
+illum 2
+
